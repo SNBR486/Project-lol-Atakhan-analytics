@@ -10,6 +10,9 @@ The project builds a pipeline that:
 
 > Note: the `raw/` folder contains the **most fundamental / raw data** – one JSON file per match with both the match metadata and timeline.
 
+## Demo Video
+
+YouTube: https://www.youtube.com/watch?v=RCMx7qsRHpw
 ---
 
 ## 1. Repository structure
